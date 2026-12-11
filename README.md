@@ -1,5 +1,7 @@
 # EXP-3-Adder-sub
 ## Design and Verification of Half Adder and Half Subtractor
+## NAME: RITHIKA PRIYADHARSHINI
+## DATE:30/09/2026
 ### Aim
 To design and verify basic one-bit arithmetic circuits using Verilog HDL.
 ### Theory / Synopsis
@@ -84,6 +86,7 @@ The Half Adder and Half Subtractor were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ### Output
+<img width="1600" height="831" alt="WhatsApp Image 2026-12-10 at 8 22 31 PM (2)" src="https://github.com/user-attachments/assets/8bc4cf39-07d2-4913-bd27-315e57bffff8" />
 
 
 ### Viva-Voce Questions
